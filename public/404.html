@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOME NEXUS – Redirecting</title>
+    <script>
+      (function () {
+        var base = '/NEXUS-Family/';
+        var path = window.location.pathname;
+        var relative = path.indexOf(base) === 0 ? path.slice(base.length) : '';
+        var hash = window.location.hash || (relative ? '#/' + relative.replace(/^\/+/, '') : '#/dashboard');
+        window.location.replace(base + hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <a href="/NEXUS-Family/">Buka HOME NEXUS</a>
+    </noscript>
+  </body>
+</html>

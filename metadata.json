@@ -1,0 +1,6 @@
+{
+  "name": "HOME NEXUS",
+  "description": "One Home. One Family. One Connected Life. Pusat kendali rumah tangga modern untuk mengelola aktivitas rumah, perkembangan anak, kesehatan, keuangan, tabungan, dan kalender keluarga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
